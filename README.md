@@ -2,9 +2,11 @@
 
 [**Baixar ManyFiscal_Setup.exe (v0.35.2)**](https://github.com/manyminds-projetos-produtos/manyfiscal-downloads/releases/download/v0.35.2/ManyFiscal_Setup.exe)
 
+[**Baixar o manual de operação em PDF (v0.35.2 · V01)**](https://github.com/manyminds-projetos-produtos/manyfiscal-downloads/releases/download/v0.35.2/ManyFiscal_Manual_do_Portal_v0.35.2_V01.pdf)
+
 ## Como instalar no Windows
 
-1. Clique no link acima. O download está disponível sem login no GitHub.
+1. Clique em **Baixar ManyFiscal_Setup.exe** no início desta página. O download está disponível sem login no GitHub.
 2. Na pasta **Downloads**, abra `ManyFiscal_Setup.exe` com sua conta habitual do Windows e siga as instruções. A instalação é por usuário e dispensa acesso de administrador. O instalador já inclui o portal e o banco de dados.
 3. Ao concluir, abra **Many Fiscal** pelo menu **Iniciar**. No navegador, use a tela **Primeiro acesso** para criar o administrador do portal. Nos próximos acessos, entre com essa conta.
 
