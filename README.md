@@ -14,7 +14,7 @@ O instalador piloto v0.35.2 está sem assinatura digital.
 
 1. Interrompa a instalação ou o uso do portal. Mantenha o Defender ativo e o arquivo bloqueado ou em quarentena.
 2. Abra **Segurança do Windows → Proteção contra vírus e ameaças → Histórico de proteção**. Expanda o alerta do Many Fiscal. [Como consultar o histórico de proteção](https://support.microsoft.com/pt-br/windows/security/windows-security/protection-history-in-the-windows-security-app)
-3. Envie à equipe de TI o **nome da detecção**, o **caminho do arquivo** em **Itens afetados** e a **data e hora** do alerta. Se o histórico estiver vazio, informe o horário em que tentou abrir o programa para que a equipe localize o evento.
-4. Caso já tenha permitido o arquivo, peça à equipe de TI para revisar a entrada em **Ameaças permitidas** e remover a permissão enquanto investiga. Retome a instalação ou o uso após a orientação da equipe.
+3. Envie ao **Guilherme Baú** o **nome da detecção**, o **caminho do arquivo** em **Itens afetados** e a **data e hora** do alerta. Se o histórico estiver vazio, informe a ele o horário em que tentou abrir o programa.
+4. Caso já tenha permitido o arquivo, avise o Guilherme Baú para que ele revise a entrada em **Ameaças permitidas** e oriente a remoção da permissão durante a análise. Aguarde a orientação dele antes de retomar a instalação ou o uso.
 
 [Consultar os detalhes da versão v0.35.2](https://github.com/manyminds-projetos-produtos/manyfiscal-downloads/releases/tag/v0.35.2)
