@@ -2,7 +2,7 @@
 
 [**Baixar ManyFiscal_Setup.exe (v0.36.1)**](https://github.com/manyminds-projetos-produtos/manyfiscal-downloads/releases/download/v0.36.1/ManyFiscal_Setup.exe)
 
-[**Baixar o manual de operação em PDF (v0.35.2 · V01)**](https://github.com/manyminds-projetos-produtos/manyfiscal-downloads/releases/download/v0.35.2/ManyFiscal_Manual_do_Portal_v0.35.2_V01.pdf)
+[**Baixar o manual de operação em PDF (v0.36.1 · V02)**](https://github.com/manyminds-projetos-produtos/manyfiscal-downloads/releases/download/v0.36.1/ManyFiscal_Manual_do_Portal_v0.36.1_V02.pdf)
 
 ## Como instalar no Windows
 
